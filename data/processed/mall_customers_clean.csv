@@ -1,0 +1,201 @@
+id_cliente,genero,edad,educacion,estado_civil,ingreso_anual_k,puntaje_gasto,educacion_desconocida,estado_civil_desconocido,outlier_ingreso,grupo_etario,tramo_ingreso,nivel_gasto,genero_cod,educacion_ord,ec_Casado/a,ec_Desconocido,ec_Divorciado/a,ec_Soltero/a,edad_z,ingreso_z,gasto_z,segmento_id,segmento
+1,Masculino,19,Enseñanza media,Casado/a,15,39,0,0,0,18-25,Bajo,Medio,0,2.0,1,0,0,0,-1.4245687900521393,-1.7389991930659485,-0.43480147996914814,4,Bajo ingreso / bajo gasto
+2,Masculino,21,Universitaria,Soltero/a,15,81,0,0,0,18-25,Bajo,Alto,0,4.0,0,0,0,1,-1.2810354107017978,-1.7389991930659485,1.195704069915157,2,Bajo ingreso / alto gasto
+3,Femenino,20,Universitaria,Casado/a,16,6,0,0,0,18-25,Bajo,Bajo,1,4.0,1,0,0,0,-1.3528021003769686,-1.7008297638941763,-1.7159129834496736,4,Bajo ingreso / bajo gasto
+4,Femenino,23,Enseñanza media,Desconocido,16,77,0,1,0,18-25,Bajo,Alto,1,2.0,0,1,0,0,-1.1375020313514563,-1.7008297638941763,1.0404178270690327,2,Bajo ingreso / alto gasto
+5,Femenino,31,Sin estudios,Casado/a,17,40,0,0,0,26-35,Bajo,Medio,1,1.0,1,0,0,0,-0.5633685139500905,-1.6626603347224038,-0.3959799192576171,4,Bajo ingreso / bajo gasto
+6,Femenino,22,Universitaria,Casado/a,17,76,0,0,0,18-25,Bajo,Alto,1,4.0,1,0,0,0,-1.209268721026627,-1.6626603347224038,1.0015962663575015,2,Bajo ingreso / alto gasto
+7,Femenino,35,Desconocido,Casado/a,18,6,1,0,0,26-35,Bajo,Bajo,1,,1,0,0,0,-0.2763017552494075,-1.6244909055506316,-1.7159129834496736,4,Bajo ingreso / bajo gasto
+8,Femenino,23,Enseñanza media,Desconocido,18,94,0,1,0,18-25,Bajo,Alto,1,2.0,0,1,0,0,-1.1375020313514563,-1.6244909055506316,1.700384359165061,2,Bajo ingreso / alto gasto
+9,Masculino,64,Sin estudios,Soltero/a,19,3,0,0,0,56-70,Bajo,Bajo,0,1.0,0,0,0,1,1.804932245330544,-1.5863214763788591,-1.832377665584267,4,Bajo ingreso / bajo gasto
+10,Femenino,30,Universitaria,Soltero/a,19,72,0,0,0,26-35,Bajo,Alto,1,4.0,0,0,0,1,-0.6351352036252612,-1.5863214763788591,0.8463100235113773,2,Bajo ingreso / alto gasto
+11,Masculino,67,Sin estudios,Desconocido,19,14,0,1,0,56-70,Bajo,Bajo,0,1.0,0,1,0,0,2.0202323143560563,-1.5863214763788591,-1.405340497757425,4,Bajo ingreso / bajo gasto
+12,Femenino,35,Desconocido,Casado/a,19,99,1,0,0,26-35,Bajo,Alto,1,,1,0,0,0,-0.2763017552494075,-1.5863214763788591,1.8944921627227165,2,Bajo ingreso / alto gasto
+13,Femenino,58,Técnico/College,Soltero/a,20,15,0,0,0,56-70,Bajo,Bajo,1,3.0,0,0,0,1,1.3743321072795196,-1.5481520472070869,-1.3665189370458939,4,Bajo ingreso / bajo gasto
+14,Femenino,24,Universitaria,Desconocido,20,77,0,1,0,18-25,Bajo,Alto,1,4.0,0,1,0,0,-1.0657353416762856,-1.5481520472070869,1.0404178270690327,2,Bajo ingreso / alto gasto
+15,Masculino,37,Universitaria,Casado/a,20,13,0,0,0,36-45,Bajo,Bajo,0,4.0,1,0,0,0,-0.13276837589906598,-1.5481520472070869,-1.444162058468956,4,Bajo ingreso / bajo gasto
+16,Masculino,22,Desconocido,Desconocido,20,79,1,1,0,18-25,Bajo,Alto,0,,0,1,0,0,-1.209268721026627,-1.5481520472070869,1.118060948492095,2,Bajo ingreso / alto gasto
+17,Femenino,35,Postgrado,Soltero/a,21,35,0,0,0,26-35,Bajo,Medio,1,5.0,0,0,0,1,-0.2763017552494075,-1.5099826180353144,-0.5900877228152724,4,Bajo ingreso / bajo gasto
+18,Masculino,20,Desconocido,Casado/a,21,66,1,0,0,18-25,Bajo,Medio,0,,1,0,0,0,-1.3528021003769686,-1.5099826180353144,0.6133806592421909,2,Bajo ingreso / alto gasto
+19,Masculino,52,Enseñanza media,Casado/a,23,29,0,0,0,46-55,Bajo,Bajo,0,2.0,1,0,0,0,0.9437319692284951,-1.4336437596917697,-0.823017087084459,4,Bajo ingreso / bajo gasto
+20,Femenino,35,Universitaria,Casado/a,23,98,0,0,0,26-35,Bajo,Alto,1,4.0,1,0,0,0,-0.2763017552494075,-1.4336437596917697,1.8556706020111853,2,Bajo ingreso / alto gasto
+21,Masculino,35,Doctorado,Divorciado/a,24,35,0,0,0,26-35,Bajo,Medio,0,6.0,0,0,1,0,-0.2763017552494075,-1.3954743305199975,-0.5900877228152724,4,Bajo ingreso / bajo gasto
+22,Masculino,25,Universitaria,Casado/a,24,73,0,0,0,18-25,Bajo,Alto,0,4.0,1,0,0,0,-0.9939686520011148,-1.3954743305199975,0.8851315842229084,2,Bajo ingreso / alto gasto
+23,Femenino,46,Enseñanza media,Casado/a,25,5,0,0,0,46-55,Bajo,Bajo,1,2.0,1,0,0,0,0.5131318311774707,-1.357304901348225,-1.7547345441612048,4,Bajo ingreso / bajo gasto
+24,Masculino,31,Desconocido,Soltero/a,25,73,1,0,0,26-35,Bajo,Alto,0,,0,0,0,1,-0.5633685139500905,-1.357304901348225,0.8851315842229084,2,Bajo ingreso / alto gasto
+25,Femenino,54,Desconocido,Casado/a,28,14,1,0,0,46-55,Bajo,Bajo,1,,1,0,0,0,1.0872653485788366,-1.2427966138329078,-1.405340497757425,4,Bajo ingreso / bajo gasto
+26,Masculino,29,Universitaria,Soltero/a,28,82,0,0,0,26-35,Bajo,Alto,0,4.0,0,0,0,1,-0.706901893300432,-1.2427966138329078,1.234525630626688,2,Bajo ingreso / alto gasto
+27,Femenino,45,Enseñanza media,Desconocido,28,32,0,1,0,36-45,Bajo,Bajo,1,2.0,0,1,0,0,0.44136514150229994,-1.2427966138329078,-0.7065524049498657,4,Bajo ingreso / bajo gasto
+28,Masculino,35,Desconocido,Casado/a,28,61,1,0,0,26-35,Bajo,Medio,0,,1,0,0,0,-0.2763017552494075,-1.2427966138329078,0.4192728556845355,2,Bajo ingreso / alto gasto
+29,Femenino,40,Sin estudios,Soltero/a,29,31,0,0,0,36-45,Bajo,Bajo,1,1.0,0,0,0,1,0.08253169312644625,-1.2046271846611356,-0.7453739656613968,4,Bajo ingreso / bajo gasto
+30,Femenino,23,Enseñanza media,Casado/a,29,87,0,0,0,18-25,Bajo,Alto,1,2.0,1,0,0,0,-1.1375020313514563,-1.2046271846611356,1.4286334341843434,2,Bajo ingreso / alto gasto
+31,Masculino,60,Desconocido,Casado/a,30,4,1,0,0,56-70,Bajo,Bajo,0,,1,0,0,0,1.517865486629861,-1.1664577554893631,-1.7935561048727358,4,Bajo ingreso / bajo gasto
+32,Femenino,21,Sin estudios,Casado/a,30,73,0,0,0,18-25,Bajo,Alto,1,1.0,1,0,0,0,-1.2810354107017978,-1.1664577554893631,0.8851315842229084,2,Bajo ingreso / alto gasto
+33,Masculino,53,Universitaria,Casado/a,33,4,0,0,0,46-55,Bajo,Bajo,0,4.0,1,0,0,0,1.0154986589036659,-1.0519494679740462,-1.7935561048727358,4,Bajo ingreso / bajo gasto
+34,Masculino,18,Técnico/College,Casado/a,33,92,0,0,0,18-25,Bajo,Alto,0,3.0,1,0,0,0,-1.49633547972731,-1.0519494679740462,1.622741237741999,2,Bajo ingreso / alto gasto
+35,Femenino,49,Universitaria,Casado/a,33,14,0,0,0,46-55,Bajo,Bajo,1,4.0,1,0,0,0,0.728431900202983,-1.0519494679740462,-1.405340497757425,4,Bajo ingreso / bajo gasto
+36,Femenino,21,Técnico/College,Soltero/a,33,81,0,0,0,18-25,Bajo,Alto,1,3.0,0,0,0,1,-1.2810354107017978,-1.0519494679740462,1.195704069915157,2,Bajo ingreso / alto gasto
+37,Femenino,42,Universitaria,Casado/a,34,17,0,0,0,36-45,Bajo,Bajo,1,4.0,1,0,0,0,0.22606507247678773,-1.0137800388022737,-1.288875815622832,4,Bajo ingreso / bajo gasto
+38,Femenino,30,Enseñanza media,Casado/a,34,73,0,0,0,26-35,Bajo,Alto,1,2.0,1,0,0,0,-0.6351352036252612,-1.0137800388022737,0.8851315842229084,2,Bajo ingreso / alto gasto
+39,Femenino,36,Universitaria,Desconocido,37,26,0,1,0,36-45,Bajo,Bajo,1,4.0,0,1,0,0,-0.20453506557423673,-0.8992717512869568,-0.9394817692190521,4,Bajo ingreso / bajo gasto
+40,Femenino,20,Doctorado,Casado/a,37,75,0,0,0,18-25,Bajo,Alto,1,6.0,1,0,0,0,-1.3528021003769686,-0.8992717512869568,0.9627747056459706,2,Bajo ingreso / alto gasto
+41,Femenino,65,Universitaria,Soltero/a,38,35,0,0,0,56-70,Bajo,Medio,1,4.0,0,0,0,1,1.8766989350057148,-0.8611023221151844,-0.5900877228152724,4,Bajo ingreso / bajo gasto
+42,Masculino,24,Desconocido,Casado/a,38,92,1,0,0,18-25,Bajo,Alto,0,,1,0,0,0,-1.0657353416762856,-0.8611023221151844,1.622741237741999,2,Bajo ingreso / alto gasto
+43,Masculino,48,Técnico/College,Soltero/a,39,36,0,0,0,46-55,Bajo,Medio,0,3.0,0,0,0,1,0.6566652105278122,-0.8229328929434121,-0.5512661621037414,4,Bajo ingreso / bajo gasto
+44,Femenino,31,Enseñanza media,Casado/a,39,61,0,0,0,26-35,Bajo,Medio,1,2.0,1,0,0,0,-0.5633685139500905,-0.8229328929434121,0.4192728556845355,0,Ingreso medio / gasto medio
+45,Femenino,49,Universitaria,Soltero/a,39,28,0,0,0,46-55,Bajo,Bajo,1,4.0,0,0,0,1,0.728431900202983,-0.8229328929434121,-0.86183864779599,4,Bajo ingreso / bajo gasto
+46,Femenino,24,Sin estudios,Soltero/a,39,65,0,0,0,18-25,Bajo,Medio,1,1.0,0,0,0,1,-1.0657353416762856,-0.8229328929434121,0.5745590985306598,2,Bajo ingreso / alto gasto
+47,Femenino,50,Doctorado,Casado/a,40,55,0,0,0,46-55,Bajo,Medio,1,6.0,1,0,0,0,0.8001985898781537,-0.7847634637716397,0.18634349141534906,0,Ingreso medio / gasto medio
+48,Femenino,27,Doctorado,Casado/a,40,47,0,0,0,26-35,Bajo,Medio,1,6.0,1,0,0,0,-0.8504352726507735,-0.7847634637716397,-0.12422899427689955,0,Ingreso medio / gasto medio
+49,Femenino,29,Enseñanza media,Casado/a,40,42,0,0,0,26-35,Bajo,Medio,1,2.0,1,0,0,0,-0.706901893300432,-0.7847634637716397,-0.31833679783455493,0,Ingreso medio / gasto medio
+50,Femenino,31,Técnico/College,Soltero/a,40,42,0,0,0,26-35,Bajo,Medio,1,3.0,0,0,0,1,-0.5633685139500905,-0.7847634637716397,-0.31833679783455493,0,Ingreso medio / gasto medio
+51,Femenino,49,Desconocido,Casado/a,42,52,1,0,0,46-55,Bajo,Medio,1,,1,0,0,0,0.728431900202983,-0.7084246054280949,0.06987880928075582,0,Ingreso medio / gasto medio
+52,Masculino,33,Universitaria,Casado/a,42,60,0,0,0,26-35,Bajo,Medio,0,4.0,1,0,0,0,-0.41983513459974897,-0.7084246054280949,0.38045129497300445,0,Ingreso medio / gasto medio
+53,Femenino,31,Enseñanza media,Casado/a,43,54,0,0,0,26-35,Bajo,Medio,1,2.0,1,0,0,0,-0.5633685139500905,-0.6702551762563226,0.14752193070381797,0,Ingreso medio / gasto medio
+54,Masculino,59,Desconocido,Casado/a,43,60,1,0,0,56-70,Bajo,Medio,0,,1,0,0,0,1.4460987969546903,-0.6702551762563226,0.38045129497300445,0,Ingreso medio / gasto medio
+55,Femenino,50,Universitaria,Casado/a,43,45,0,0,0,46-55,Bajo,Medio,1,4.0,1,0,0,0,0.8001985898781537,-0.6702551762563226,-0.20187211569996172,0,Ingreso medio / gasto medio
+56,Masculino,47,Universitaria,Desconocido,43,41,0,1,0,46-55,Bajo,Medio,0,4.0,0,1,0,0,0.5848985208526415,-0.6702551762563226,-0.357158358546086,0,Ingreso medio / gasto medio
+57,Femenino,51,Universitaria,Soltero/a,44,50,0,0,0,46-55,Bajo,Medio,1,4.0,0,0,0,1,0.8719652795533244,-0.6320857470845502,-0.007764312142306325,0,Ingreso medio / gasto medio
+58,Masculino,69,Sin estudios,Casado/a,44,46,0,0,0,56-70,Bajo,Medio,0,1.0,1,0,0,0,2.163765693706398,-0.6320857470845502,-0.16305055498843063,0,Ingreso medio / gasto medio
+59,Femenino,27,Universitaria,Casado/a,46,51,0,0,0,26-35,Bajo,Medio,1,4.0,1,0,0,0,-0.8504352726507735,-0.5557468887410055,0.03105724856922475,0,Ingreso medio / gasto medio
+60,Masculino,53,Enseñanza media,Soltero/a,46,46,0,0,0,46-55,Bajo,Medio,0,2.0,0,0,0,1,1.0154986589036659,-0.5557468887410055,-0.16305055498843063,0,Ingreso medio / gasto medio
+61,Masculino,70,Desconocido,Casado/a,46,56,1,0,0,56-70,Bajo,Medio,0,,1,0,0,0,2.2355323833815683,-0.5557468887410055,0.22516505212688012,0,Ingreso medio / gasto medio
+62,Masculino,19,Universitaria,Casado/a,46,55,0,0,0,18-25,Bajo,Medio,0,4.0,1,0,0,0,-1.4245687900521393,-0.5557468887410055,0.18634349141534906,0,Ingreso medio / gasto medio
+63,Femenino,67,Enseñanza media,Divorciado/a,47,52,0,0,0,56-70,Bajo,Medio,1,2.0,0,0,1,0,2.0202323143560563,-0.5175774595692332,0.06987880928075582,0,Ingreso medio / gasto medio
+64,Femenino,54,Postgrado,Soltero/a,47,59,0,0,0,46-55,Bajo,Medio,1,5.0,0,0,0,1,1.0872653485788366,-0.5175774595692332,0.34162973426147336,0,Ingreso medio / gasto medio
+65,Masculino,63,Enseñanza media,Soltero/a,48,51,0,0,0,56-70,Bajo,Medio,0,2.0,0,0,0,1,1.7331655556553733,-0.4794080303974609,0.03105724856922475,0,Ingreso medio / gasto medio
+66,Masculino,18,Sin estudios,Soltero/a,48,59,0,0,0,18-25,Bajo,Medio,0,1.0,0,0,0,1,-1.49633547972731,-0.4794080303974609,0.34162973426147336,0,Ingreso medio / gasto medio
+67,Femenino,43,Técnico/College,Casado/a,48,50,0,0,0,36-45,Bajo,Medio,1,3.0,1,0,0,0,0.2978317621519585,-0.4794080303974609,-0.007764312142306325,0,Ingreso medio / gasto medio
+68,Femenino,68,Sin estudios,Soltero/a,48,48,0,0,0,56-70,Bajo,Medio,1,1.0,0,0,0,1,2.091999004031227,-0.4794080303974609,-0.08540743356536848,0,Ingreso medio / gasto medio
+69,Masculino,19,Universitaria,Casado/a,48,59,0,0,0,18-25,Bajo,Medio,0,4.0,1,0,0,0,-1.4245687900521393,-0.4794080303974609,0.34162973426147336,0,Ingreso medio / gasto medio
+70,Femenino,32,Doctorado,Casado/a,48,47,0,0,0,26-35,Bajo,Medio,1,6.0,1,0,0,0,-0.49160182427491966,-0.4794080303974609,-0.12422899427689955,0,Ingreso medio / gasto medio
+71,Masculino,70,Universitaria,Soltero/a,49,55,0,0,0,56-70,Medio,Medio,0,4.0,0,0,0,1,2.2355323833815683,-0.44123860122568853,0.18634349141534906,0,Ingreso medio / gasto medio
+72,Femenino,47,Universitaria,Casado/a,49,42,0,0,0,46-55,Medio,Medio,1,4.0,1,0,0,0,0.5848985208526415,-0.44123860122568853,-0.31833679783455493,0,Ingreso medio / gasto medio
+73,Femenino,60,Universitaria,Desconocido,50,49,0,1,0,56-70,Medio,Medio,1,4.0,0,1,0,0,1.517865486629861,-0.4030691720539161,-0.046585872853837404,0,Ingreso medio / gasto medio
+74,Femenino,60,Sin estudios,Casado/a,50,56,0,0,0,56-70,Medio,Medio,1,1.0,1,0,0,0,1.517865486629861,-0.4030691720539161,0.22516505212688012,0,Ingreso medio / gasto medio
+75,Masculino,59,Técnico/College,Soltero/a,54,47,0,0,0,56-70,Medio,Medio,0,3.0,0,0,0,1,1.4460987969546903,-0.2503914553668267,-0.12422899427689955,0,Ingreso medio / gasto medio
+76,Masculino,26,Universitaria,Soltero/a,54,54,0,0,0,26-35,Medio,Medio,0,4.0,0,0,0,1,-0.9222019623259441,-0.2503914553668267,0.14752193070381797,0,Ingreso medio / gasto medio
+77,Femenino,45,Universitaria,Soltero/a,54,53,0,0,0,36-45,Medio,Medio,1,4.0,0,0,0,1,0.44136514150229994,-0.2503914553668267,0.1087003699922869,0,Ingreso medio / gasto medio
+78,Masculino,40,Sin estudios,Soltero/a,54,48,0,0,0,36-45,Medio,Medio,0,1.0,0,0,0,1,0.08253169312644625,-0.2503914553668267,-0.08540743356536848,0,Ingreso medio / gasto medio
+79,Femenino,23,Universitaria,Divorciado/a,54,52,0,0,0,18-25,Medio,Medio,1,4.0,0,0,1,0,-1.1375020313514563,-0.2503914553668267,0.06987880928075582,0,Ingreso medio / gasto medio
+80,Femenino,49,Universitaria,Casado/a,54,42,0,0,0,46-55,Medio,Medio,1,4.0,1,0,0,0,0.728431900202983,-0.2503914553668267,-0.31833679783455493,0,Ingreso medio / gasto medio
+81,Masculino,57,Universitaria,Casado/a,54,51,0,0,0,56-70,Medio,Medio,0,4.0,1,0,0,0,1.3025654176043489,-0.2503914553668267,0.03105724856922475,0,Ingreso medio / gasto medio
+82,Masculino,38,Desconocido,Desconocido,54,55,1,1,0,36-45,Medio,Medio,0,,0,1,0,0,-0.061001686223895235,-0.2503914553668267,0.18634349141534906,0,Ingreso medio / gasto medio
+83,Masculino,67,Desconocido,Casado/a,54,41,1,0,0,56-70,Medio,Medio,0,,1,0,0,0,2.0202323143560563,-0.2503914553668267,-0.357158358546086,0,Ingreso medio / gasto medio
+84,Femenino,46,Universitaria,Casado/a,54,44,0,0,0,46-55,Medio,Medio,1,4.0,1,0,0,0,0.5131318311774707,-0.2503914553668267,-0.24069367641149278,0,Ingreso medio / gasto medio
+85,Femenino,21,Universitaria,Divorciado/a,54,57,0,0,0,18-25,Medio,Medio,1,4.0,0,0,1,0,-1.2810354107017978,-0.2503914553668267,0.2639866128384112,0,Ingreso medio / gasto medio
+86,Masculino,48,Universitaria,Casado/a,54,46,0,0,0,46-55,Medio,Medio,0,4.0,1,0,0,0,0.6566652105278122,-0.2503914553668267,-0.16305055498843063,0,Ingreso medio / gasto medio
+87,Femenino,55,Enseñanza media,Soltero/a,57,58,0,0,0,46-55,Medio,Medio,1,2.0,0,0,0,1,1.1590320382540074,-0.13588316785150967,0.30280817354994227,0,Ingreso medio / gasto medio
+88,Femenino,22,Sin estudios,Soltero/a,57,55,0,0,0,18-25,Medio,Medio,1,1.0,0,0,0,1,-1.209268721026627,-0.13588316785150967,0.18634349141534906,0,Ingreso medio / gasto medio
+89,Femenino,34,Enseñanza media,Soltero/a,58,60,0,0,0,26-35,Medio,Medio,1,2.0,0,0,0,1,-0.3480684449245782,-0.09771373867973732,0.38045129497300445,0,Ingreso medio / gasto medio
+90,Femenino,50,Desconocido,Casado/a,58,46,1,0,0,46-55,Medio,Medio,1,,1,0,0,0,0.8001985898781537,-0.09771373867973732,-0.16305055498843063,0,Ingreso medio / gasto medio
+91,Femenino,68,Enseñanza media,Soltero/a,59,55,0,0,0,56-70,Medio,Medio,1,2.0,0,0,0,1,2.091999004031227,-0.05954430950796496,0.18634349141534906,0,Ingreso medio / gasto medio
+92,Masculino,18,Enseñanza media,Soltero/a,59,41,0,0,0,18-25,Medio,Medio,0,2.0,0,0,0,1,-1.49633547972731,-0.05954430950796496,-0.357158358546086,0,Ingreso medio / gasto medio
+93,Masculino,48,Universitaria,Soltero/a,60,49,0,0,0,46-55,Medio,Medio,0,4.0,0,0,0,1,0.6566652105278122,-0.021374880336192604,-0.046585872853837404,0,Ingreso medio / gasto medio
+94,Femenino,40,Universitaria,Soltero/a,60,40,0,0,0,36-45,Medio,Medio,1,4.0,0,0,0,1,0.08253169312644625,-0.021374880336192604,-0.3959799192576171,0,Ingreso medio / gasto medio
+95,Femenino,32,Desconocido,Casado/a,60,42,1,0,0,26-35,Medio,Medio,1,,1,0,0,0,-0.49160182427491966,-0.021374880336192604,-0.31833679783455493,0,Ingreso medio / gasto medio
+96,Masculino,24,Universitaria,Casado/a,60,52,0,0,0,18-25,Medio,Medio,0,4.0,1,0,0,0,-1.0657353416762856,-0.021374880336192604,0.06987880928075582,0,Ingreso medio / gasto medio
+97,Femenino,47,Universitaria,Casado/a,60,47,0,0,0,46-55,Medio,Medio,1,4.0,1,0,0,0,0.5848985208526415,-0.021374880336192604,-0.12422899427689955,0,Ingreso medio / gasto medio
+98,Femenino,27,Doctorado,Casado/a,60,50,0,0,0,26-35,Medio,Medio,1,6.0,1,0,0,0,-0.8504352726507735,-0.021374880336192604,-0.007764312142306325,0,Ingreso medio / gasto medio
+99,Masculino,48,Técnico/College,Casado/a,61,42,0,0,0,46-55,Medio,Medio,0,3.0,1,0,0,0,0.6566652105278122,0.01679454883557975,-0.31833679783455493,0,Ingreso medio / gasto medio
+100,Masculino,20,Desconocido,Casado/a,61,49,1,0,0,18-25,Medio,Medio,0,,1,0,0,0,-1.3528021003769686,0.01679454883557975,-0.046585872853837404,0,Ingreso medio / gasto medio
+101,Femenino,23,Técnico/College,Soltero/a,62,41,0,0,0,18-25,Medio,Medio,1,3.0,0,0,0,1,-1.1375020313514563,0.0549639780073521,-0.357158358546086,0,Ingreso medio / gasto medio
+102,Femenino,49,Desconocido,Casado/a,62,48,1,0,0,46-55,Medio,Medio,1,,1,0,0,0,0.728431900202983,0.0549639780073521,-0.08540743356536848,0,Ingreso medio / gasto medio
+103,Masculino,67,Universitaria,Casado/a,62,59,0,0,0,56-70,Medio,Medio,0,4.0,1,0,0,0,2.0202323143560563,0.0549639780073521,0.34162973426147336,0,Ingreso medio / gasto medio
+104,Masculino,26,Universitaria,Soltero/a,62,55,0,0,0,26-35,Medio,Medio,0,4.0,0,0,0,1,-0.9222019623259441,0.0549639780073521,0.18634349141534906,0,Ingreso medio / gasto medio
+105,Masculino,49,Enseñanza media,Desconocido,62,56,0,1,0,46-55,Medio,Medio,0,2.0,0,1,0,0,0.728431900202983,0.0549639780073521,0.22516505212688012,0,Ingreso medio / gasto medio
+106,Femenino,21,Postgrado,Casado/a,62,42,0,0,0,18-25,Medio,Medio,1,5.0,1,0,0,0,-1.2810354107017978,0.0549639780073521,-0.31833679783455493,0,Ingreso medio / gasto medio
+107,Femenino,66,Postgrado,Soltero/a,63,50,0,0,0,56-70,Medio,Medio,1,5.0,0,0,0,1,1.9484656246808856,0.09313340717912445,-0.007764312142306325,0,Ingreso medio / gasto medio
+108,Masculino,54,Sin estudios,Casado/a,63,46,0,0,0,46-55,Medio,Medio,0,1.0,1,0,0,0,1.0872653485788366,0.09313340717912445,-0.16305055498843063,0,Ingreso medio / gasto medio
+109,Masculino,68,Desconocido,Casado/a,63,43,1,0,0,56-70,Medio,Medio,0,,1,0,0,0,2.091999004031227,0.09313340717912445,-0.27951523712302384,0,Ingreso medio / gasto medio
+110,Masculino,66,Desconocido,Divorciado/a,63,48,1,0,0,56-70,Medio,Medio,0,,0,0,1,0,1.9484656246808856,0.09313340717912445,-0.08540743356536848,0,Ingreso medio / gasto medio
+111,Masculino,65,Universitaria,Casado/a,63,52,0,0,0,56-70,Medio,Medio,0,4.0,1,0,0,0,1.8766989350057148,0.09313340717912445,0.06987880928075582,0,Ingreso medio / gasto medio
+112,Femenino,19,Desconocido,Casado/a,63,54,1,0,0,18-25,Medio,Medio,1,,1,0,0,0,-1.4245687900521393,0.09313340717912445,0.14752193070381797,0,Ingreso medio / gasto medio
+113,Femenino,38,Enseñanza media,Divorciado/a,64,42,0,0,0,36-45,Medio,Medio,1,2.0,0,0,1,0,-0.061001686223895235,0.13130283635089682,-0.31833679783455493,0,Ingreso medio / gasto medio
+114,Masculino,19,Sin estudios,Casado/a,64,46,0,0,0,18-25,Medio,Medio,0,1.0,1,0,0,0,-1.4245687900521393,0.13130283635089682,-0.16305055498843063,0,Ingreso medio / gasto medio
+115,Femenino,18,Universitaria,Soltero/a,65,48,0,0,0,18-25,Medio,Medio,1,4.0,0,0,0,1,-1.49633547972731,0.16947226552266917,-0.08540743356536848,0,Ingreso medio / gasto medio
+116,Femenino,19,Universitaria,Soltero/a,65,50,0,0,0,18-25,Medio,Medio,1,4.0,0,0,0,1,-1.4245687900521393,0.16947226552266917,-0.007764312142306325,0,Ingreso medio / gasto medio
+117,Femenino,63,Enseñanza media,Desconocido,65,43,0,1,0,56-70,Medio,Medio,1,2.0,0,1,0,0,1.7331655556553733,0.16947226552266917,-0.27951523712302384,0,Ingreso medio / gasto medio
+118,Femenino,49,Enseñanza media,Soltero/a,65,59,0,0,0,46-55,Medio,Medio,1,2.0,0,0,0,1,0.728431900202983,0.16947226552266917,0.34162973426147336,0,Ingreso medio / gasto medio
+119,Femenino,51,Doctorado,Casado/a,67,43,0,0,0,46-55,Medio,Medio,1,6.0,1,0,0,0,0.8719652795533244,0.24581112386621387,-0.27951523712302384,0,Ingreso medio / gasto medio
+120,Femenino,50,Enseñanza media,Casado/a,67,57,0,0,0,46-55,Medio,Medio,1,2.0,1,0,0,0,0.8001985898781537,0.24581112386621387,0.2639866128384112,0,Ingreso medio / gasto medio
+121,Masculino,27,Universitaria,Soltero/a,67,56,0,0,0,26-35,Medio,Medio,0,4.0,0,0,0,1,-0.8504352726507735,0.24581112386621387,0.22516505212688012,0,Ingreso medio / gasto medio
+122,Femenino,38,Doctorado,Casado/a,67,40,0,0,0,36-45,Medio,Medio,1,6.0,1,0,0,0,-0.061001686223895235,0.24581112386621387,-0.3959799192576171,0,Ingreso medio / gasto medio
+123,Femenino,40,Enseñanza media,Casado/a,69,58,0,0,0,36-45,Medio,Medio,1,2.0,1,0,0,0,0.08253169312644625,0.3221499822097586,0.30280817354994227,0,Ingreso medio / gasto medio
+124,Masculino,39,Enseñanza media,Soltero/a,69,91,0,0,0,36-45,Medio,Alto,0,2.0,0,0,0,1,0.010765003451275509,0.3221499822097586,1.5839196770304678,1,Alto ingreso / alto gasto
+125,Femenino,23,Técnico/College,Soltero/a,70,29,0,0,0,18-25,Medio,Bajo,1,3.0,0,0,0,1,-1.1375020313514563,0.36031941138153095,-0.823017087084459,3,Alto ingreso / bajo gasto
+126,Femenino,31,Universitaria,Soltero/a,70,77,0,0,0,26-35,Medio,Alto,1,4.0,0,0,0,1,-0.5633685139500905,0.36031941138153095,1.0404178270690327,1,Alto ingreso / alto gasto
+127,Masculino,43,Universitaria,Soltero/a,71,35,0,0,0,36-45,Medio,Medio,0,4.0,0,0,0,1,0.2978317621519585,0.3984888405533033,-0.5900877228152724,0,Ingreso medio / gasto medio
+128,Masculino,40,Universitaria,Casado/a,71,95,0,0,0,36-45,Medio,Alto,0,4.0,1,0,0,0,0.08253169312644625,0.3984888405533033,1.7392059198765921,1,Alto ingreso / alto gasto
+129,Masculino,59,Enseñanza media,Soltero/a,71,11,0,0,0,56-70,Medio,Bajo,0,2.0,0,0,0,1,1.4460987969546903,0.3984888405533033,-1.5218051798920182,3,Alto ingreso / bajo gasto
+130,Masculino,38,Sin estudios,Desconocido,71,75,0,1,0,36-45,Medio,Alto,0,1.0,0,1,0,0,-0.061001686223895235,0.3984888405533033,0.9627747056459706,1,Alto ingreso / alto gasto
+131,Masculino,47,Universitaria,Casado/a,71,9,0,0,0,46-55,Medio,Bajo,0,4.0,1,0,0,0,0.5848985208526415,0.3984888405533033,-1.5994483013150804,3,Alto ingreso / bajo gasto
+132,Masculino,39,Desconocido,Casado/a,71,75,1,0,0,36-45,Medio,Alto,0,,1,0,0,0,0.010765003451275509,0.3984888405533033,0.9627747056459706,1,Alto ingreso / alto gasto
+133,Femenino,25,Universitaria,Casado/a,72,34,0,0,0,18-25,Medio,Medio,1,4.0,1,0,0,0,-0.9939686520011148,0.43665826972507565,-0.6289092835268035,0,Ingreso medio / gasto medio
+134,Femenino,31,Universitaria,Casado/a,72,71,0,0,0,26-35,Medio,Alto,1,4.0,1,0,0,0,-0.5633685139500905,0.43665826972507565,0.8074884627998463,1,Alto ingreso / alto gasto
+135,Masculino,20,Doctorado,Soltero/a,73,5,0,0,0,18-25,Alto,Bajo,0,6.0,0,0,0,1,-1.3528021003769686,0.474827698896848,-1.7547345441612048,3,Alto ingreso / bajo gasto
+136,Femenino,29,Universitaria,Soltero/a,73,88,0,0,0,26-35,Alto,Alto,1,4.0,0,0,0,1,-0.706901893300432,0.474827698896848,1.4674549948958746,1,Alto ingreso / alto gasto
+137,Femenino,44,Enseñanza media,Divorciado/a,73,7,0,0,0,36-45,Alto,Bajo,1,2.0,0,0,1,0,0.36959845182712925,0.474827698896848,-1.6770914227381426,3,Alto ingreso / bajo gasto
+138,Masculino,32,Técnico/College,Divorciado/a,73,73,0,0,0,26-35,Alto,Alto,0,3.0,0,0,1,0,-0.49160182427491966,0.474827698896848,0.8851315842229084,1,Alto ingreso / alto gasto
+139,Masculino,19,Técnico/College,Casado/a,74,10,0,0,0,18-25,Alto,Bajo,0,3.0,1,0,0,0,-1.4245687900521393,0.5129971280686204,-1.5606267406035494,3,Alto ingreso / bajo gasto
+140,Femenino,35,Postgrado,Soltero/a,74,72,0,0,0,26-35,Alto,Alto,1,5.0,0,0,0,1,-0.2763017552494075,0.5129971280686204,0.8463100235113773,1,Alto ingreso / alto gasto
+141,Femenino,57,Enseñanza media,Casado/a,75,5,0,0,0,56-70,Alto,Bajo,1,2.0,1,0,0,0,1.3025654176043489,0.5511665572403928,-1.7547345441612048,3,Alto ingreso / bajo gasto
+142,Masculino,32,Desconocido,Soltero/a,75,93,1,0,0,26-35,Alto,Alto,0,,0,0,0,1,-0.49160182427491966,0.5511665572403928,1.66156279845353,1,Alto ingreso / alto gasto
+143,Femenino,28,Universitaria,Casado/a,76,40,0,0,0,26-35,Alto,Medio,1,4.0,1,0,0,0,-0.7786685829756027,0.5893359864121651,-0.3959799192576171,0,Ingreso medio / gasto medio
+144,Femenino,32,Universitaria,Soltero/a,76,87,0,0,0,26-35,Alto,Alto,1,4.0,0,0,0,1,-0.49160182427491966,0.5893359864121651,1.4286334341843434,1,Alto ingreso / alto gasto
+145,Masculino,25,Técnico/College,Soltero/a,77,12,0,0,0,18-25,Alto,Bajo,0,3.0,0,0,0,1,-0.9939686520011148,0.6275054155839375,-1.4829836191804873,3,Alto ingreso / bajo gasto
+146,Masculino,28,Sin estudios,Casado/a,77,97,0,0,0,26-35,Alto,Alto,0,1.0,1,0,0,0,-0.7786685829756027,0.6275054155839375,1.8168490412996543,1,Alto ingreso / alto gasto
+147,Masculino,48,Universitaria,Soltero/a,77,36,0,0,0,46-55,Alto,Medio,0,4.0,0,0,0,1,0.6566652105278122,0.6275054155839375,-0.5512661621037414,3,Alto ingreso / bajo gasto
+148,Femenino,32,Universitaria,Casado/a,77,74,0,0,0,26-35,Alto,Alto,1,4.0,1,0,0,0,-0.49160182427491966,0.6275054155839375,0.9239531449344395,1,Alto ingreso / alto gasto
+149,Femenino,34,Universitaria,Casado/a,78,22,0,0,0,26-35,Alto,Bajo,1,4.0,1,0,0,0,-0.3480684449245782,0.6656748447557098,-1.0947680120651764,3,Alto ingreso / bajo gasto
+150,Masculino,34,Enseñanza media,Casado/a,78,90,0,0,0,26-35,Alto,Alto,0,2.0,1,0,0,0,-0.3480684449245782,0.6656748447557098,1.5450981163189368,1,Alto ingreso / alto gasto
+151,Masculino,43,Enseñanza media,Soltero/a,78,17,0,0,0,36-45,Alto,Bajo,0,2.0,0,0,0,1,0.2978317621519585,0.6656748447557098,-1.288875815622832,3,Alto ingreso / bajo gasto
+152,Masculino,39,Universitaria,Casado/a,78,88,0,0,0,36-45,Alto,Alto,0,4.0,1,0,0,0,0.010765003451275509,0.6656748447557098,1.4674549948958746,1,Alto ingreso / alto gasto
+153,Femenino,44,Universitaria,Soltero/a,78,20,0,0,0,36-45,Alto,Bajo,1,4.0,0,0,0,1,0.36959845182712925,0.6656748447557098,-1.1724111334882386,3,Alto ingreso / bajo gasto
+154,Femenino,38,Sin estudios,Soltero/a,78,76,0,0,0,36-45,Alto,Alto,1,1.0,0,0,0,1,-0.061001686223895235,0.6656748447557098,1.0015962663575015,1,Alto ingreso / alto gasto
+155,Femenino,47,Técnico/College,Casado/a,78,16,0,0,0,46-55,Alto,Bajo,1,3.0,1,0,0,0,0.5848985208526415,0.6656748447557098,-1.327697376334363,3,Alto ingreso / bajo gasto
+156,Femenino,27,Desconocido,Casado/a,78,89,1,0,0,26-35,Alto,Alto,1,,1,0,0,0,-0.8504352726507735,0.6656748447557098,1.5062765556074056,1,Alto ingreso / alto gasto
+157,Masculino,37,Enseñanza media,Soltero/a,78,1,0,0,0,36-45,Alto,Bajo,0,2.0,0,0,0,1,-0.13276837589906598,0.6656748447557098,-1.9100207870073291,3,Alto ingreso / bajo gasto
+158,Femenino,30,Doctorado,Casado/a,78,78,0,0,0,26-35,Alto,Alto,1,6.0,1,0,0,0,-0.6351352036252612,0.6656748447557098,1.0792393877805637,1,Alto ingreso / alto gasto
+159,Masculino,34,Sin estudios,Casado/a,78,1,0,0,0,26-35,Alto,Bajo,0,1.0,1,0,0,0,-0.3480684449245782,0.6656748447557098,-1.9100207870073291,3,Alto ingreso / bajo gasto
+160,Femenino,30,Universitaria,Divorciado/a,78,73,0,0,0,26-35,Alto,Alto,1,4.0,0,0,1,0,-0.6351352036252612,0.6656748447557098,0.8851315842229084,1,Alto ingreso / alto gasto
+161,Femenino,56,Enseñanza media,Casado/a,79,35,0,0,0,56-70,Alto,Medio,1,2.0,1,0,0,0,1.230798727929178,0.7038442739274822,-0.5900877228152724,3,Alto ingreso / bajo gasto
+162,Femenino,29,Técnico/College,Soltero/a,79,83,0,0,0,26-35,Alto,Alto,1,3.0,0,0,0,1,-0.706901893300432,0.7038442739274822,1.2733471913382193,1,Alto ingreso / alto gasto
+163,Masculino,19,Sin estudios,Casado/a,81,5,0,0,0,18-25,Alto,Bajo,0,1.0,1,0,0,0,-1.4245687900521393,0.7801831322710269,-1.7547345441612048,3,Alto ingreso / bajo gasto
+164,Femenino,31,Desconocido,Divorciado/a,81,93,1,0,0,26-35,Alto,Alto,1,,0,0,1,0,-0.5633685139500905,0.7801831322710269,1.66156279845353,1,Alto ingreso / alto gasto
+165,Masculino,50,Sin estudios,Casado/a,85,26,0,0,0,46-55,Alto,Bajo,0,1.0,1,0,0,0,0.8001985898781537,0.9328608489581163,-0.9394817692190521,3,Alto ingreso / bajo gasto
+166,Femenino,36,Sin estudios,Casado/a,85,75,0,0,0,36-45,Alto,Alto,1,1.0,1,0,0,0,-0.20453506557423673,0.9328608489581163,0.9627747056459706,1,Alto ingreso / alto gasto
+167,Masculino,42,Sin estudios,Casado/a,86,20,0,0,0,36-45,Alto,Bajo,0,1.0,1,0,0,0,0.22606507247678773,0.9710302781298886,-1.1724111334882386,3,Alto ingreso / bajo gasto
+168,Femenino,33,Sin estudios,Casado/a,86,95,0,0,0,26-35,Alto,Alto,1,1.0,1,0,0,0,-0.41983513459974897,0.9710302781298886,1.7392059198765921,1,Alto ingreso / alto gasto
+169,Femenino,36,Universitaria,Soltero/a,87,27,0,0,0,36-45,Alto,Bajo,1,4.0,0,0,0,1,-0.20453506557423673,1.009199707301661,-0.900660208507521,3,Alto ingreso / bajo gasto
+170,Masculino,32,Enseñanza media,Casado/a,87,63,0,0,0,26-35,Alto,Medio,0,2.0,1,0,0,0,-0.49160182427491966,1.009199707301661,0.49691597710759766,1,Alto ingreso / alto gasto
+171,Masculino,40,Sin estudios,Divorciado/a,87,13,0,0,0,36-45,Alto,Bajo,0,1.0,0,0,1,0,0.08253169312644625,1.009199707301661,-1.444162058468956,3,Alto ingreso / bajo gasto
+172,Masculino,28,Enseñanza media,Casado/a,87,75,0,0,0,26-35,Alto,Alto,0,2.0,1,0,0,0,-0.7786685829756027,1.009199707301661,0.9627747056459706,1,Alto ingreso / alto gasto
+173,Masculino,36,Desconocido,Casado/a,87,10,1,0,0,36-45,Alto,Bajo,0,,1,0,0,0,-0.20453506557423673,1.009199707301661,-1.5606267406035494,3,Alto ingreso / bajo gasto
+174,Masculino,36,Enseñanza media,Casado/a,87,92,0,0,0,36-45,Alto,Alto,0,2.0,1,0,0,0,-0.20453506557423673,1.009199707301661,1.622741237741999,1,Alto ingreso / alto gasto
+175,Femenino,52,Enseñanza media,Casado/a,88,13,0,0,0,46-55,Alto,Bajo,1,2.0,1,0,0,0,0.9437319692284951,1.0473691364734332,-1.444162058468956,3,Alto ingreso / bajo gasto
+176,Femenino,30,Universitaria,Divorciado/a,88,86,0,0,0,26-35,Alto,Alto,1,4.0,0,0,1,0,-0.6351352036252612,1.0473691364734332,1.3898118734728124,1,Alto ingreso / alto gasto
+177,Masculino,58,Sin estudios,Casado/a,88,15,0,0,0,56-70,Alto,Bajo,0,1.0,1,0,0,0,1.3743321072795196,1.0473691364734332,-1.3665189370458939,3,Alto ingreso / bajo gasto
+178,Masculino,27,Universitaria,Casado/a,88,69,0,0,0,26-35,Alto,Alto,0,4.0,1,0,0,0,-0.8504352726507735,1.0473691364734332,0.7298453413767841,1,Alto ingreso / alto gasto
+179,Masculino,59,Sin estudios,Soltero/a,93,14,0,0,0,56-70,Alto,Bajo,0,1.0,0,0,0,1,1.4460987969546903,1.238216282332295,-1.405340497757425,3,Alto ingreso / bajo gasto
+180,Masculino,35,Sin estudios,Casado/a,93,90,0,0,0,26-35,Alto,Alto,0,1.0,1,0,0,0,-0.2763017552494075,1.238216282332295,1.5450981163189368,1,Alto ingreso / alto gasto
+181,Femenino,37,Sin estudios,Casado/a,97,32,0,0,0,36-45,Alto,Bajo,1,1.0,1,0,0,0,-0.13276837589906598,1.3908939990193845,-0.7065524049498657,3,Alto ingreso / bajo gasto
+182,Femenino,32,Universitaria,Casado/a,97,86,0,0,0,26-35,Alto,Alto,1,4.0,1,0,0,0,-0.49160182427491966,1.3908939990193845,1.3898118734728124,1,Alto ingreso / alto gasto
+183,Masculino,46,Sin estudios,Casado/a,98,15,0,0,0,46-55,Alto,Bajo,0,1.0,1,0,0,0,0.5131318311774707,1.429063428191157,-1.3665189370458939,3,Alto ingreso / bajo gasto
+184,Femenino,29,Universitaria,Casado/a,98,88,0,0,0,26-35,Alto,Alto,1,4.0,1,0,0,0,-0.706901893300432,1.429063428191157,1.4674549948958746,1,Alto ingreso / alto gasto
+185,Femenino,41,Universitaria,Casado/a,99,39,0,0,0,36-45,Alto,Medio,1,4.0,1,0,0,0,0.154298382801617,1.4672328573629292,-0.43480147996914814,3,Alto ingreso / bajo gasto
+186,Masculino,30,Sin estudios,Soltero/a,99,97,0,0,0,26-35,Alto,Alto,0,1.0,0,0,0,1,-0.6351352036252612,1.4672328573629292,1.8168490412996543,1,Alto ingreso / alto gasto
+187,Femenino,54,Postgrado,Soltero/a,101,24,0,0,0,46-55,Alto,Bajo,1,5.0,0,0,0,1,1.0872653485788366,1.543571715706474,-1.0171248906421142,3,Alto ingreso / bajo gasto
+188,Masculino,28,Técnico/College,Soltero/a,101,68,0,0,0,26-35,Alto,Alto,0,3.0,0,0,0,1,-0.7786685829756027,1.543571715706474,0.691023780665253,1,Alto ingreso / alto gasto
+189,Femenino,41,Enseñanza media,Casado/a,103,17,0,0,0,36-45,Alto,Bajo,1,2.0,1,0,0,0,0.154298382801617,1.6199105740500186,-1.288875815622832,3,Alto ingreso / bajo gasto
+190,Femenino,36,Postgrado,Casado/a,103,85,0,0,0,36-45,Alto,Alto,1,5.0,1,0,0,0,-0.20453506557423673,1.6199105740500186,1.3509903127612812,1,Alto ingreso / alto gasto
+191,Femenino,34,Universitaria,Casado/a,103,23,0,0,0,26-35,Alto,Bajo,1,4.0,1,0,0,0,-0.3480684449245782,1.6199105740500186,-1.0559464513536454,3,Alto ingreso / bajo gasto
+192,Femenino,32,Universitaria,Desconocido,103,69,0,1,0,26-35,Alto,Alto,1,4.0,0,1,0,0,-0.49160182427491966,1.6199105740500186,0.7298453413767841,1,Alto ingreso / alto gasto
+193,Masculino,33,Universitaria,Casado/a,113,8,0,0,0,26-35,Alto,Bajo,0,4.0,1,0,0,0,-0.41983513459974897,2.0016048657677423,-1.6382698620266116,3,Alto ingreso / bajo gasto
+194,Femenino,38,Doctorado,Casado/a,113,91,0,0,0,36-45,Alto,Alto,1,6.0,1,0,0,0,-0.061001686223895235,2.0016048657677423,1.5839196770304678,1,Alto ingreso / alto gasto
+195,Femenino,47,Postgrado,Casado/a,120,16,0,0,0,46-55,Alto,Bajo,1,5.0,1,0,0,0,0.5848985208526415,2.2687908699701484,-1.327697376334363,3,Alto ingreso / bajo gasto
+196,Femenino,35,Enseñanza media,Casado/a,120,79,0,0,0,26-35,Alto,Alto,1,2.0,1,0,0,0,-0.2763017552494075,2.2687908699701484,1.118060948492095,1,Alto ingreso / alto gasto
+197,Femenino,45,Enseñanza media,Desconocido,126,28,0,1,0,36-45,Alto,Bajo,1,2.0,0,1,0,0,0.44136514150229994,2.4978074450007828,-0.86183864779599,3,Alto ingreso / bajo gasto
+198,Masculino,32,Sin estudios,Casado/a,126,74,0,0,0,26-35,Alto,Alto,0,1.0,1,0,0,0,-0.49160182427491966,2.4978074450007828,0.9239531449344395,1,Alto ingreso / alto gasto
+199,Masculino,32,Enseñanza media,Casado/a,137,18,0,0,1,26-35,Alto,Bajo,0,2.0,1,0,0,0,-0.49160182427491966,2.9176711658902788,-1.2500542549113007,3,Alto ingreso / bajo gasto
+200,Masculino,30,Técnico/College,Casado/a,137,83,0,0,1,26-35,Alto,Alto,0,3.0,1,0,0,0,-0.6351352036252612,2.9176711658902788,1.2733471913382193,1,Alto ingreso / alto gasto

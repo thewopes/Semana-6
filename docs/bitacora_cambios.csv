@@ -1,0 +1,14 @@
+fecha_hora,paso,detalle,filas_resultantes
+2026-12-01 01:06,Carga,Se cargó Mall_Customers.xlsx,200
+2026-12-01 01:06,Normalización de nombres,Se eliminó el espacio en 'Education ' y se renombraron las 7 columnas a snake_case,200
+2026-12-01 01:06,Normalización de texto,Se aplicó trim a las variables categóricas,200
+2026-12-01 01:06,Estandarización de categorías,Género M/F a Femenino/Masculino; educación y estado civil traducidos,200
+2026-12-01 01:06,Nulos ocultos,"Unknown -> 'Desconocido' (educación=26, estado civil=15) + banderas",200
+2026-12-01 01:06,Depuración,Duplicados y registros fuera de dominio eliminados: 0,200
+2026-12-01 01:06,Outliers,2 clientes con ingreso > 132.75 k$ se conservan y se marcan,200
+2026-12-01 01:06,Tipos de datos,Categóricas convertidas a tipo category,200
+2026-12-01 01:06,Transformación,"Se crearon grupo_etario, tramo_ingreso (terciles) y nivel_gasto",200
+2026-12-01 01:06,Codificación,"Género binario, educación ordinal y estado civil one-hot",200
+2026-12-01 01:06,Normalización numérica,"StandardScaler sobre edad, ingreso y gasto (media 0, desv. 1)",200
+2026-12-01 01:06,Validación final,Todas las reglas de consistencia se cumplen,200
+2026-12-01 01:06,Segmentación,K-Means k=5 sobre ingreso y gasto escalados,200

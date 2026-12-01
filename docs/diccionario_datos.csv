@@ -1,0 +1,18 @@
+variable,tipo,descripción,origen
+id_cliente,int,Identificador único del cliente,CustomerID
+genero,category,Femenino / Masculino,Gender (F/M estandarizado)
+edad,int,Edad en años (18-70),Age
+educacion,category,Nivel educativo; Desconocido = sin dato,Education (traducido)
+estado_civil,category,Estado civil; Desconocido = sin dato,Marital Status (traducido)
+ingreso_anual_k,int,Ingreso anual en miles de USD,Annual Income (k$)
+puntaje_gasto,int,Índice de gasto asignado por el mall (1-100),Spending Score (1-100)
+educacion_desconocida / estado_civil_desconocido,int 0/1,Bandera de dato faltante oculto,Derivada
+outlier_ingreso,int 0/1,1 si ingreso supera el límite IQR,Derivada
+grupo_etario,category,Tramos 18-25 … 56-70,Derivada de edad
+tramo_ingreso,category,Terciles Bajo/Medio/Alto,Derivada de ingreso
+nivel_gasto,category,Bajo (1-33) / Medio (34-66) / Alto (67-100),Derivada de gasto
+genero_cod,int 0/1,1 = Femenino,Codificación binaria
+educacion_ord,float,1 Sin estudios … 6 Doctorado (NaN si Desconocido),Codificación ordinal
+ec_*,int 0/1,One-hot de estado civil,Codificación one-hot
+edad_z / ingreso_z / gasto_z,float,Variables estandarizadas (z-score),StandardScaler
+segmento_id / segmento,int / str,Segmento asignado por K-Means,Modelo
